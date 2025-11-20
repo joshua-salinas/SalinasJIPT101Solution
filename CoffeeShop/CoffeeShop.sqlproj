@@ -7,7 +7,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectVersion>4.1</ProjectVersion>
     <ProjectGuid>{0edf11dd-78f1-4a61-97c1-43022d0ef0f4}</ProjectGuid>
-    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql150DatabaseSchemaProvider</DSP>
     <OutputType>Database</OutputType>
     <RootPath>
     </RootPath>
@@ -60,6 +60,20 @@
     <Folder Include="Stored Procedure" />
   </ItemGroup>
   <ItemGroup>
-    <Build Include="Table\Table1.sql" />
+    <Build Include="Table\CoffeeShop.sql" />
+    <Build Include="Stored Procedure\GetAllCoffeeShop.sql" />
+    <Build Include="Stored Procedure\UpdateCoffeeShop.sql" />
+    <Build Include="Stored Procedure\DeleteCoffeeShop.sql" />
+    <Build Include="Stored Procedure\CreateCoffeeShop.sql" />
+    <Build Include="Stored Procedure\GetCoffeeShop.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <RefactorLog Include="CoffeeShop.refactorlog" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="CoffeeShop.publish.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <PostDeploy Include="Script.PostDeployment1.sql" />
   </ItemGroup>
 </Project>

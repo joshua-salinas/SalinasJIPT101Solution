@@ -13,6 +13,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SalinasFramework", "Salinas
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SalinasYouTubeViewer", "SalinasYouTubeViewer\SalinasYouTubeViewer.csproj", "{EC8984BE-C0E4-4E1B-80BB-5C3F575C2CAC}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{247C0EEC-001C-4DE6-9239-6541F0DC482F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Framework", "Framework\Framework.csproj", "{50E598F9-DA1A-4569-B5B4-2F1FFBD88FF9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -41,6 +45,14 @@ Global
 		{EC8984BE-C0E4-4E1B-80BB-5C3F575C2CAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EC8984BE-C0E4-4E1B-80BB-5C3F575C2CAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EC8984BE-C0E4-4E1B-80BB-5C3F575C2CAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{247C0EEC-001C-4DE6-9239-6541F0DC482F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{247C0EEC-001C-4DE6-9239-6541F0DC482F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{247C0EEC-001C-4DE6-9239-6541F0DC482F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{247C0EEC-001C-4DE6-9239-6541F0DC482F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50E598F9-DA1A-4569-B5B4-2F1FFBD88FF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50E598F9-DA1A-4569-B5B4-2F1FFBD88FF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50E598F9-DA1A-4569-B5B4-2F1FFBD88FF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50E598F9-DA1A-4569-B5B4-2F1FFBD88FF9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
